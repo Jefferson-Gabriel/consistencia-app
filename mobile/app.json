@@ -3,6 +3,7 @@
     "name": "Consistência",
     "slug": "consistencia-app",
     "version": "1.0.0",
+    "owner": "jeffersongabriel123s-team",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
     "ios": {
@@ -17,7 +18,7 @@
     },
     "extra": {
       "eas": {
-        "projectId": "eff15bbd-97bc-4e86-bce0-d34b634283c5"
+        "projectId": "MANTENHA-SEU-PROJECT-ID-ATUAL-AQUI"
       }
     }
   }
