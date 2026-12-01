@@ -6,6 +6,13 @@
     "owner": "jeffersongabriel123s-team",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
+    "newArchEnabled": false,
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/eff15bbd-97bc-4e86-bce0-d34b634283c5"
+    },
     "ios": {
       "supportsTablet": false,
       "bundleIdentifier": "br.com.consistencia.app"
